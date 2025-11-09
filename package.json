@@ -1,8 +1,12 @@
 {
   "name": "@liamsteele/phaser-texture-util",
-  "version": "1.0.0",
+  "version": "1.0.6",
   "description": "A set of utilities for handling textures in Phaser",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [ "src", "dist" ],
   "scripts": {
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
